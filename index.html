@@ -1,53 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yousif Alsabah - Software Engineer & Robotics/AI Specialist</title>
+    <title>Yousif Alsabah — Software Engineer & Robotics/AI</title>
+    <meta name="description" content="Yousif Alsabah — Software Engineer at Intel, Master's candidate at ASU in Robotics & AI.">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="alternate icon" href="favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <!-- Custom cursor elements -->
-    <div class="cursor-dot" aria-hidden="true"></div>
-    <div class="cursor-ring" aria-hidden="true"></div>
 
-    <!-- Scroll Progress Bar -->
     <div class="scroll-progress"></div>
 
-    <!-- Animated Background -->
-    <div class="bg-animation"></div>
-
-    <!-- Navigation -->
-    <nav>
+    <!-- Nav -->
+    <nav id="mainNav">
         <div class="nav-container">
-            <a href="#home" class="logo logo-circle" aria-label="Yousif Alsabah home">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="44" height="44" role="img"
-                    aria-label="YA initials">
-                    <defs>
-                        <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" stop-color="#4facfe" />
-                            <stop offset="100%" stop-color="#00f2fe" />
-                        </linearGradient>
-                        <linearGradient id="logoBg" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" stop-color="#151521" />
-                            <stop offset="100%" stop-color="#1a1a2e" />
-                        </linearGradient>
-                    </defs>
-                    <circle cx="28" cy="28" r="27" fill="url(#logoBg)" stroke="url(#logoGrad)" stroke-width="1.5" />
-                    <text x="28" y="35" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="18"
-                        fill="url(#logoGrad)">YA</text>
-                </svg>
-            </a>
+            <a href="#home" class="nav-logo">Yousif Alsabah</a>
             <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
@@ -55,430 +27,397 @@
                 <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">
-                <i class="fas fa-moon" aria-hidden="true"></i>
-            </button>
-            <button class="theme-toggle cursor-toggle" id="cursorToggle" aria-label="Disable custom cursor"
-                title="Toggle custom cursor">
-                <i class="fas fa-mouse-pointer" aria-hidden="true"></i>
-            </button>
-            <div class="menu-toggle" id="menuToggle">
-                <span></span>
-                <span></span>
-                <span></span>
+            <div class="nav-end">
+                <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button class="hamburger" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero" id="home">
-        <div class="hero-content">
-            <!-- Availability Badge -->
-            <div class="availability-badge">
-                <span class="dot"></span>
-                Open to new opportunities
-            </div>
-            <div class="hero-greeting">👋 Hello, I'm</div>
-            <h1 class="hero-title">Yousif Alsabah</h1>
-            <p class="hero-subtitle">Software Engineer & Robotics/AI Specialist</p>
-            <p class="hero-description">
-                Master's candidate in Robotics & Autonomous Systems at ASU with a passion for building
-                intelligent systems, enterprise applications, and cutting-edge automation solutions.
-                Currently engineering the future at Intel.
+        <div class="container">
+            <p class="eyebrow">Software Engineer &amp; Robotics / AI</p>
+            <h1 class="hero-name">Yousif<br>Alsabah</h1>
+            <p class="hero-sub">
+                MS Robotics &amp; AI at <strong>Arizona State University</strong> ·
+                SWE Intern at <strong>Intel Corporation</strong>
             </p>
-            <div class="hero-buttons">
-                <a href="#contact" class="btn btn-primary">
-                    <i class="fas fa-envelope"></i> Get In Touch
+            <p class="hero-bio">
+                Building intelligent systems and enterprise applications. Passionate about
+                robotics, computer vision, and AI-driven automation.
+            </p>
+            <div class="btn-row">
+                <a href="#contact" class="btn btn-solid">
+                    <i class="fas fa-envelope"></i> Get in Touch
                 </a>
-                <a href="#projects" class="btn btn-secondary">
+                <a href="#projects" class="btn btn-outline">
                     <i class="fas fa-code"></i> View Work
                 </a>
-                <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+                <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">
                     <i class="fas fa-download"></i> Resume
                 </a>
             </div>
-            <div class="social-links">
-                <a href="https://linkedin.com/in/yalsabah" target="_blank" aria-label="LinkedIn">
+            <div class="social-row">
+                <a href="https://linkedin.com/in/yalsabah" target="_blank" rel="noopener" aria-label="LinkedIn">
                     <i class="fab fa-linkedin-in"></i>
                 </a>
-                <a href="https://github.com/yalsabah" target="_blank" aria-label="GitHub">
+                <a href="https://github.com/yalsabah" target="_blank" rel="noopener" aria-label="GitHub">
                     <i class="fab fa-github"></i>
                 </a>
                 <a href="mailto:yalsabahh@gmail.com" aria-label="Email">
                     <i class="fas fa-envelope"></i>
                 </a>
-                <a href="tel:602-885-7908" aria-label="Phone">
-                    <i class="fas fa-phone"></i>
-                </a>
             </div>
         </div>
     </section>
 
-    <!-- About Section with Stats -->
+    <!-- About -->
     <section id="about">
-        <h2 class="section-title">About Me</h2>
-        <p class="section-subtitle">Building the future, one line of code at a time</p>
-
-        <div class="stats-grid">
-            <div class="stat-card animate-on-scroll">
-                <span class="stat-number">4.00</span>
-                <span class="stat-label">Master's GPA</span>
-            </div>
-            <div class="stat-card animate-on-scroll">
-                <span class="stat-number">3.75</span>
-                <span class="stat-label">Bachelor's GPA</span>
-            </div>
-            <div class="stat-card animate-on-scroll">
-                <span class="stat-number">2+</span>
-                <span class="stat-label">Years at Intel</span>
-            </div>
-            <div class="stat-card animate-on-scroll">
-                <span class="stat-number">10+</span>
-                <span class="stat-label">Technologies</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience">
-        <h2 class="section-title">Work Experience</h2>
-        <p class="section-subtitle">Professional journey and achievements</p>
-
-        <div class="experience-grid">
-            <!-- Software Developer Intern -->
-            <div class="experience-card animate-on-scroll">
-                <div class="experience-header">
-                    <div>
-                        <div class="experience-title">Software Developer Intern</div>
-                        <div class="experience-company">Intel Corporation</div>
-                    </div>
-                </div>
-                <div class="experience-meta">
-                    <span><i class="fas fa-calendar"></i> Aug. 2023 – Present</span>
-                    <span><i class="fas fa-map-marker-alt"></i> Chandler, AZ</span>
-                </div>
-                <ul class="experience-description">
-                    <li>Designed and developed two large-scale React-based enterprise UI applications supporting factory
-                        workflows, data visualization, and role-specific user interactions</li>
-                    <li>Built interactive charts, graphs, and data tables using AG Grid and Recharts to visualize
-                        real-time application data and operational metrics, improving data visibility and reducing
-                        manual data lookup time by 30%</li>
-                    <li>Implemented Redux for centralized state management across 10+ UI views, reducing state-related
-                        bugs and improving feature development velocity by 25%</li>
-                    <li>Developed role-based UI authorization supporting 2+ user roles and managing access for 1,000+
-                        internal users across multiple factory sites, ensuring secure, permission-driven feature
-                        availability</li>
-                </ul>
-                <div class="tech-tags">
-                    <span class="tech-tag">TypeScript</span>
-                    <span class="tech-tag">React</span>
-                    <span class="tech-tag">Redux</span>
-                    <span class="tech-tag">Tailwind CSS</span>
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">AG Grid</span>
-                    <span class="tech-tag">Recharts</span>
-                </div>
-            </div>
-
-            <!-- Web Development Intern -->
-            <div class="experience-card animate-on-scroll">
-                <div class="experience-header">
-                    <div>
-                        <div class="experience-title">Web Development Intern</div>
-                        <div class="experience-company">Intel Corporation</div>
-                    </div>
-                </div>
-                <div class="experience-meta">
-                    <span><i class="fas fa-calendar"></i> Sept. 2022 – Aug. 2023</span>
-                    <span><i class="fas fa-map-marker-alt"></i> Chandler, AZ</span>
-                </div>
-                <ul class="experience-description">
-                    <li>Designed and implemented two internal web platforms used to monitor and log operations for
-                        5,000+ factory personnel, improving operational efficiency by 15%</li>
-                    <li>Automated over 10,000 manual email workflows using Microsoft Power Automate, improving response
-                        times by 35% and reducing processing delays by 20%</li>
-                    <li>Built Python automation tools including a lossless TIFF-to-PNG conversion pipeline, reducing
-                        file sizes by 50% while preserving checksum-verified integrity</li>
-                    <li>Implemented a block-hash image comparison algorithm achieving 83.6% similarity and improving
-                        defect detection throughput by 40%</li>
-                </ul>
-                <div class="tech-tags">
-                    <span class="tech-tag">TypeScript</span>
-                    <span class="tech-tag">JavaScript</span>
-                    <span class="tech-tag">Node.js</span>
-                    <span class="tech-tag">.NET</span>
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">OpenCV</span>
-                    <span class="tech-tag">MySQL</span>
-                    <span class="tech-tag">Power Automate</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2 class="section-title">Featured Projects</h2>
-        <p class="section-subtitle">Innovative solutions and technical implementations</p>
-
-        <div class="projects-grid">
-            <!-- Project 1: VinCritiq -->
-            <div class="project-card animate-on-scroll">
-                <div class="project-icon">
-                    <i class="fas fa-car"></i>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">VinCritiq</h3>
-                    <p class="project-date"><i class="fas fa-calendar"></i> Jan. 2026 – Present</p>
-                    <p class="project-description">
-                        AI-Powered Vehicle Deal Analysis Platform — a full-stack React SPA integrating the
-                        Claude API with real-time streaming for AI-driven vehicle deal assessments.
-                    </p>
-                    <ul class="project-highlights">
-                        <li>Claude API streaming with structured &lt;REPORT&gt; JSON parsing</li>
-                        <li>Firebase Auth & Firestore + Cloudflare R2 asset storage</li>
-                        <li>Interactive Three.js 3D vehicle viewer with orbit controls</li>
-                        <li>Eliminates reliance on external GLB assets via procedural mesh</li>
-                    </ul>
-                    <div class="tech-tags">
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">Claude API</span>
-                        <span class="tech-tag">Firebase</span>
-                        <span class="tech-tag">Three.js</span>
-                        <span class="tech-tag">Cloudflare R2</span>
-                        <span class="tech-tag">JavaScript</span>
-                    </div>
-                    <button class="view-more-btn" data-project="vincritiq">View More →</button>
-                </div>
-            </div>
-
-            <!-- Project 2: Robotics & Autonomous Systems -->
-            <div class="project-card animate-on-scroll">
-                <div class="project-icon">
-                    <i class="fas fa-robot"></i>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">Robotics & Autonomous Systems</h3>
-                    <p class="project-date"><i class="fas fa-calendar"></i> Aug. 2025 – Dec. 2025</p>
-                    <p class="project-description">
-                        Autonomous robotic systems integrating computer vision, AI-driven planning, and robot
-                        manipulation using the Dobot Magician Lite.
-                    </p>
-                    <ul class="project-highlights">
-                        <li>Automated maze-solving pipeline with OpenCV & ChArUco calibration</li>
-                        <li>Agentic AI loop using Claude API for path validation & recovery</li>
-                        <li>Computer-vision Tic-Tac-Toe with Minimax decision logic</li>
-                        <li>Pixel-to-robot coordinate transformations for precise pick-and-place</li>
-                    </ul>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">OpenCV</span>
-                        <span class="tech-tag">Claude API</span>
-                        <span class="tech-tag">NumPy</span>
-                        <span class="tech-tag">ChArUco Calibration</span>
-                        <span class="tech-tag">Dobot API</span>
-                    </div>
-                    <button class="view-more-btn" data-project="robotics">View More →</button>
-                </div>
-            </div>
-
-            <!-- Project 3: Eshu/Ender -->
-            <div class="project-card animate-on-scroll">
-                <div class="project-icon">
-                    <i class="fas fa-shield-alt"></i>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">Eshu/Ender Platform</h3>
-                    <p class="project-date"><i class="fas fa-calendar"></i> Aug. 2024 – May 2025</p>
-                    <p class="project-description">
-                        Common Language Platform for Post-Exploitation Frameworks — a Flask-based unified
-                        control interface integrating Metasploit and Sliver frameworks.
-                    </p>
-                    <ul class="project-highlights">
-                        <li>Led development of unified post-exploitation platform</li>
-                        <li>REST APIs for 10+ interactive commands with real-time session tracking</li>
-                        <li>Containerized services using Docker for reproducible deployments</li>
-                        <li>Reduced workflow overhead by 40%</li>
-                    </ul>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Flask</span>
-                        <span class="tech-tag">Docker</span>
-                        <span class="tech-tag">Metasploit RPC</span>
-                        <span class="tech-tag">Sliver C2</span>
-                        <span class="tech-tag">Linux</span>
-                    </div>
-                    <button class="view-more-btn" data-project="eshu">View More →</button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Side panel for project details -->
-        <div id="projectPanel" class="project-panel" aria-hidden="true">
-            <button id="closePanel" class="close-panel" aria-label="Close panel">&times;</button>
-            <h3 id="panelTitle" class="panel-title"></h3>
-            <p id="panelDescription" class="panel-description"></p>
-            <div id="panelExtra" class="panel-extra"></div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2 class="section-title">Technical Skills</h2>
-        <p class="section-subtitle">Technologies and tools I work with</p>
-
-        <div class="skills-container">
-            <div class="skill-category animate-on-scroll">
-                <h3 class="skill-category-title">
-                    <i class="fas fa-code"></i> Programming Languages
-                </h3>
-                <div class="skill-items">
-                    <span class="skill-item">Java</span>
-                    <span class="skill-item">Python</span>
-                    <span class="skill-item">C#</span>
-                    <span class="skill-item">TypeScript</span>
-                    <span class="skill-item">JavaScript</span>
-                    <span class="skill-item">MySQL</span>
-                    <span class="skill-item">HTML/CSS</span>
-                </div>
-            </div>
-
-            <div class="skill-category animate-on-scroll">
-                <h3 class="skill-category-title">
-                    <i class="fas fa-layer-group"></i> Frameworks & Libraries
-                </h3>
-                <div class="skill-items">
-                    <span class="skill-item">React</span>
-                    <span class="skill-item">Node.js</span>
-                    <span class="skill-item">Flask</span>
-                    <span class="skill-item">Three.js</span>
-                    <span class="skill-item">Tailwind CSS</span>
-                    <span class="skill-item">Bootstrap</span>
-                </div>
-            </div>
-
-            <div class="skill-category animate-on-scroll">
-                <h3 class="skill-category-title">
-                    <i class="fas fa-robot"></i> AI/ML & Robotics
-                </h3>
-                <div class="skill-items">
-                    <span class="skill-item">Claude API</span>
-                    <span class="skill-item">OpenCV</span>
-                    <span class="skill-item">CUDA</span>
-                    <span class="skill-item">ROS 2</span>
-                    <span class="skill-item">LiDAR</span>
-                    <span class="skill-item">OpenPCDet</span>
-                    <span class="skill-item">NumPy</span>
-                </div>
-            </div>
-
-            <div class="skill-category animate-on-scroll">
-                <h3 class="skill-category-title">
-                    <i class="fas fa-tools"></i> Tools & DevOps
-                </h3>
-                <div class="skill-items">
-                    <span class="skill-item">Git</span>
-                    <span class="skill-item">Docker</span>
-                    <span class="skill-item">Firebase</span>
-                    <span class="skill-item">Cloudflare R2</span>
-                    <span class="skill-item">Jira</span>
-                    <span class="skill-item">Linux</span>
-                    <span class="skill-item">REST APIs</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education">
-        <h2 class="section-title">Education</h2>
-        <p class="section-subtitle">Academic achievements and qualifications</p>
-
-        <div class="education-grid">
-            <!-- Master's Degree -->
-            <div class="education-card animate-on-scroll">
-                <div class="education-degree">Master of Science</div>
-                <div class="education-school">Arizona State University</div>
-                <p style="color: var(--text-secondary); margin-bottom: 1rem;">
-                    Robotics and Autonomous Systems (Artificial Intelligence)
-                </p>
-                <div class="education-meta">
-                    <span class="education-gpa">GPA: 4.00</span>
-                    <span class="education-date"><i class="fas fa-calendar"></i> May 2025 – Dec. 2026 (Expected)</span>
-                </div>
-                <p class="education-location"><i class="fas fa-map-marker-alt"></i> Tempe, AZ</p>
-            </div>
-
-            <!-- Bachelor's Degree -->
-            <div class="education-card animate-on-scroll">
-                <div class="education-degree">Bachelor of Science</div>
-                <div class="education-school">Arizona State University</div>
-                <p style="color: var(--text-secondary); margin-bottom: 1rem;">
-                    Computer Science
-                </p>
-                <div class="education-meta">
-                    <span class="education-gpa">GPA: 3.75</span>
-                    <span class="education-date"><i class="fas fa-calendar"></i> August 2021 – May 2025</span>
-                </div>
-                <p class="education-location"><i class="fas fa-map-marker-alt"></i> Tempe, AZ</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <div class="contact-container animate-on-scroll">
-            <h2 class="contact-title">Let's Build Something Amazing</h2>
-            <p class="contact-description">
-                I'm always interested in hearing about new opportunities, collaborations, or just having a chat
-                about technology, AI, and robotics. Feel free to reach out!
+        <div class="container">
+            <p class="section-eyebrow">About</p>
+            <h2 class="section-heading">A bit about me</h2>
+            <p class="about-body">
+                I'm a software engineer and Master's candidate in Robotics &amp; Autonomous Systems at
+                Arizona State University, specializing in AI. At Intel I build large-scale enterprise
+                UI applications used by thousands of factory workers daily. My work spans full-stack
+                development, computer vision, robotic systems, and AI-driven automation.
             </p>
-            <div class="hero-buttons" style="margin-bottom: 2rem;">
-                <a href="mailto:yalsabahh@gmail.com" class="btn btn-primary">
-                    <i class="fas fa-envelope"></i> Email Me
-                </a>
-                <a href="https://linkedin.com/in/yalsabah" target="_blank" class="btn btn-secondary">
-                    <i class="fab fa-linkedin"></i> Connect on LinkedIn
-                </a>
+            <div class="stats-grid">
+                <div class="stat-box reveal">
+                    <span class="stat-val">4.00</span>
+                    <span class="stat-lbl">Master's GPA</span>
+                </div>
+                <div class="stat-box reveal">
+                    <span class="stat-val">3.75</span>
+                    <span class="stat-lbl">Bachelor's GPA</span>
+                </div>
+                <div class="stat-box reveal">
+                    <span class="stat-val">2+</span>
+                    <span class="stat-lbl">Years at Intel</span>
+                </div>
+                <div class="stat-box reveal">
+                    <span class="stat-val">10+</span>
+                    <span class="stat-lbl">Technologies</span>
+                </div>
             </div>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <i class="fas fa-phone"></i>
-                    <a href="tel:602-885-7908">602-885-7908</a>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+        <div class="container">
+            <p class="section-eyebrow">Experience</p>
+            <h2 class="section-heading">Where I've worked</h2>
+            <div class="exp-list">
+
+                <div class="exp-card reveal">
+                    <div class="exp-header">
+                        <div class="exp-left">
+                            <div class="exp-role">Software Developer Intern</div>
+                            <div class="exp-company">Intel Corporation</div>
+                            <div class="exp-loc">Chandler, AZ</div>
+                        </div>
+                        <div class="exp-date">Aug 2023 – Present</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Designed and developed two large-scale React enterprise UI applications supporting factory workflows, data visualization, and role-specific interactions</li>
+                        <li>Built interactive charts and data tables with AG Grid and Recharts for real-time metrics, reducing manual data lookup time by 30%</li>
+                        <li>Implemented Redux across 10+ UI views, reducing state-related bugs and improving feature velocity by 25%</li>
+                        <li>Developed role-based authorization for 2+ user roles and 1,000+ internal users across multiple factory sites</li>
+                    </ul>
+                    <div class="tag-row">
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Redux</span>
+                        <span class="tag">Tailwind CSS</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">AG Grid</span>
+                        <span class="tag">Recharts</span>
+                    </div>
                 </div>
-                <div class="contact-item">
-                    <i class="fas fa-envelope"></i>
-                    <a href="mailto:yalsabahh@gmail.com">yalsabahh@gmail.com</a>
+
+                <div class="exp-card reveal">
+                    <div class="exp-header">
+                        <div class="exp-left">
+                            <div class="exp-role">Web Development Intern</div>
+                            <div class="exp-company">Intel Corporation</div>
+                            <div class="exp-loc">Chandler, AZ</div>
+                        </div>
+                        <div class="exp-date">Sept 2022 – Aug 2023</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Designed and implemented two internal platforms monitoring operations for 5,000+ factory personnel, improving efficiency by 15%</li>
+                        <li>Automated 10,000+ manual email workflows via Power Automate, improving response times by 35% and reducing delays by 20%</li>
+                        <li>Built a lossless TIFF-to-PNG pipeline in Python, reducing file sizes by 50% with checksum-verified integrity</li>
+                        <li>Implemented a block-hash image comparison algorithm at 83.6% similarity, improving defect detection throughput by 40%</li>
+                    </ul>
+                    <div class="tag-row">
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">.NET</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">OpenCV</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Power Automate</span>
+                    </div>
                 </div>
-                <div class="contact-item">
-                    <i class="fab fa-github"></i>
-                    <a href="https://github.com/yalsabah" target="_blank">github.com/yalsabah</a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <div class="container">
+            <p class="section-eyebrow">Projects</p>
+            <h2 class="section-heading">Things I've built</h2>
+            <div class="projects-wrap">
+                <div class="projects-grid" id="projectsGrid">
+
+                    <div class="project-card reveal">
+                        <div class="proj-top">
+                            <h3 class="proj-name">VinCritiq</h3>
+                            <span class="proj-date">Jan 2026 – Present</span>
+                        </div>
+                        <p class="proj-desc">
+                            AI-powered vehicle deal analysis platform — full-stack React SPA
+                            with Claude API streaming, Firebase backend, and a Three.js 3D viewer.
+                        </p>
+                        <ul class="proj-bullets">
+                            <li>Claude API streaming with structured &lt;REPORT&gt; JSON parsing</li>
+                            <li>Firebase Auth &amp; Firestore + Cloudflare R2 asset storage</li>
+                            <li>Three.js 3D viewer via procedural mesh generation</li>
+                        </ul>
+                        <div class="tag-row">
+                            <span class="tag">React</span>
+                            <span class="tag">Claude API</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Three.js</span>
+                            <span class="tag">Cloudflare R2</span>
+                        </div>
+                        <button class="view-more-btn" data-project="vincritiq">View details →</button>
+                    </div>
+
+                    <div class="project-card reveal">
+                        <div class="proj-top">
+                            <h3 class="proj-name">Robotics &amp; Autonomous Systems</h3>
+                            <span class="proj-date">Aug – Dec 2025</span>
+                        </div>
+                        <p class="proj-desc">
+                            Autonomous robotic systems with computer vision and AI planning
+                            on the Dobot Magician Lite arm.
+                        </p>
+                        <ul class="proj-bullets">
+                            <li>Maze-solving pipeline with OpenCV &amp; ChArUco calibration</li>
+                            <li>Agentic AI loop using Claude API for path validation &amp; recovery</li>
+                            <li>Computer-vision Tic-Tac-Toe with Minimax decision logic</li>
+                        </ul>
+                        <div class="tag-row">
+                            <span class="tag">Python</span>
+                            <span class="tag">OpenCV</span>
+                            <span class="tag">Claude API</span>
+                            <span class="tag">NumPy</span>
+                            <span class="tag">Dobot API</span>
+                        </div>
+                        <button class="view-more-btn" data-project="robotics">View details →</button>
+                    </div>
+
+                    <div class="project-card reveal">
+                        <div class="proj-top">
+                            <h3 class="proj-name">Eshu / Ender Platform</h3>
+                            <span class="proj-date">Aug 2024 – May 2025</span>
+                        </div>
+                        <p class="proj-desc">
+                            Common language platform for post-exploitation frameworks —
+                            Flask-based control interface integrating Metasploit and Sliver.
+                        </p>
+                        <ul class="proj-bullets">
+                            <li>REST APIs for 10+ commands with real-time session tracking</li>
+                            <li>Docker containerization for reproducible deployments</li>
+                            <li>Reduced manual workflow overhead by 40%</li>
+                        </ul>
+                        <div class="tag-row">
+                            <span class="tag">Python</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Metasploit RPC</span>
+                            <span class="tag">Linux</span>
+                        </div>
+                        <button class="view-more-btn" data-project="eshu">View details →</button>
+                    </div>
+
                 </div>
-                <div class="contact-item">
-                    <i class="fab fa-linkedin"></i>
-                    <a href="https://linkedin.com/in/yalsabah" target="_blank">linkedin.com/in/yalsabah</a>
+
+                <!-- Side panel -->
+                <div id="projectPanel" class="project-panel" aria-hidden="true">
+                    <button id="closePanel" class="panel-close" aria-label="Close">&times;</button>
+                    <h3 id="panelTitle" class="panel-title"></h3>
+                    <p id="panelDescription" class="panel-desc"></p>
+                    <div id="panelExtra"></div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <div class="container">
+            <p class="section-eyebrow">Skills</p>
+            <h2 class="section-heading">What I work with</h2>
+            <div class="skills-grid">
+                <div class="skill-group reveal">
+                    <div class="skill-group-label"><i class="fas fa-code"></i> Languages</div>
+                    <div class="skill-chips">
+                        <span class="chip">Java</span>
+                        <span class="chip">Python</span>
+                        <span class="chip">C#</span>
+                        <span class="chip">TypeScript</span>
+                        <span class="chip">JavaScript</span>
+                        <span class="chip">MySQL</span>
+                        <span class="chip">HTML / CSS</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <div class="skill-group-label"><i class="fas fa-layer-group"></i> Frameworks</div>
+                    <div class="skill-chips">
+                        <span class="chip">React</span>
+                        <span class="chip">Node.js</span>
+                        <span class="chip">Flask</span>
+                        <span class="chip">Three.js</span>
+                        <span class="chip">Tailwind CSS</span>
+                        <span class="chip">Bootstrap</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <div class="skill-group-label"><i class="fas fa-robot"></i> AI / Robotics</div>
+                    <div class="skill-chips">
+                        <span class="chip">Claude API</span>
+                        <span class="chip">OpenCV</span>
+                        <span class="chip">CUDA</span>
+                        <span class="chip">ROS 2</span>
+                        <span class="chip">LiDAR</span>
+                        <span class="chip">OpenPCDet</span>
+                        <span class="chip">NumPy</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <div class="skill-group-label"><i class="fas fa-tools"></i> Tools</div>
+                    <div class="skill-chips">
+                        <span class="chip">Git</span>
+                        <span class="chip">Docker</span>
+                        <span class="chip">Firebase</span>
+                        <span class="chip">Cloudflare R2</span>
+                        <span class="chip">Jira</span>
+                        <span class="chip">Linux</span>
+                        <span class="chip">REST APIs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <div class="container">
+            <p class="section-eyebrow">Education</p>
+            <h2 class="section-heading">Academic background</h2>
+            <div class="edu-grid">
+                <div class="edu-card reveal">
+                    <div class="edu-school">Arizona State University</div>
+                    <div class="edu-degree">Master of Science<br>Robotics and Autonomous Systems (AI)</div>
+                    <div class="edu-meta">
+                        <span class="edu-gpa"><i class="fas fa-star"></i> GPA: 4.00</span>
+                        <span><i class="fas fa-calendar"></i> May 2025 – Dec. 2026 (Expected)</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Tempe, AZ</span>
+                    </div>
+                </div>
+                <div class="edu-card reveal">
+                    <div class="edu-school">Arizona State University</div>
+                    <div class="edu-degree">Bachelor of Science<br>Computer Science</div>
+                    <div class="edu-meta">
+                        <span class="edu-gpa"><i class="fas fa-star"></i> GPA: 3.75</span>
+                        <span><i class="fas fa-calendar"></i> August 2021 – May 2025</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Tempe, AZ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <p class="section-eyebrow">Contact</p>
+            <div class="contact-inner">
+                <h2 class="contact-heading">Let's build something together.</h2>
+                <p class="contact-body">
+                    Open to new opportunities, collaborations, or just a conversation about
+                    AI, robotics, and software engineering. Feel free to reach out.
+                </p>
+                <div class="btn-row" style="margin-bottom:2rem;">
+                    <a href="mailto:yalsabahh@gmail.com" class="btn btn-solid">
+                        <i class="fas fa-envelope"></i> Email Me
+                    </a>
+                    <a href="https://linkedin.com/in/yalsabah" target="_blank" rel="noopener" class="btn btn-outline">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+                <ul class="contact-list">
+                    <li>
+                        <a href="tel:602-885-7908" class="contact-item">
+                            <i class="fas fa-phone"></i> 602-885-7908
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:yalsabahh@gmail.com" class="contact-item">
+                            <i class="fas fa-envelope"></i> yalsabahh@gmail.com
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/yalsabah" target="_blank" rel="noopener" class="contact-item">
+                            <i class="fab fa-github"></i> github.com/yalsabah
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://linkedin.com/in/yalsabah" target="_blank" rel="noopener" class="contact-item">
+                            <i class="fab fa-linkedin"></i> linkedin.com/in/yalsabah
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://yalsabahh.com" class="contact-item">
+                            <i class="fas fa-globe"></i> yalsabahh.com
+                        </a>
+                    </li>
+                </ul>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer>
-        <div class="footer-content">
-            <p>&copy; 2025 Yousif Alsabah. All rights reserved.</p>
-            <p style="margin-top: 0.5rem; font-size: 0.9rem;">
-                Designed & Built with <i class="fas fa-heart" style="color: var(--accent-color);"></i> using HTML, CSS,
-                and JavaScript
-            </p>
+        <div class="footer-inner">
+            <p class="footer-copy">&copy; 2025 Yousif Alsabah &mdash; Built with HTML, CSS &amp; JS.</p>
+            <div class="social-row">
+                <a href="https://github.com/yalsabah" target="_blank" rel="noopener" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/yalsabah" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
         </div>
     </footer>
 
-    <!-- Back to Top Button -->
     <button class="back-to-top" aria-label="Back to top">
         <i class="fas fa-chevron-up"></i>
     </button>
 
     <script src="script.js"></script>
 </body>
-
 </html>
